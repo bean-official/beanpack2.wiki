@@ -1,5 +1,3 @@
-# BeanPack 2.0 Modlist
-
 ## Animals
 - Naturalist
 - Doggy Talents 2
