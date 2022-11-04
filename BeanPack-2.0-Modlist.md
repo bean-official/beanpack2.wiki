@@ -1,22 +1,22 @@
-## Animals
+### Animals
 - Naturalist
 - Doggy Talents 2
 - Lovely Snails
 - Duckling
 
-## Food and Drank
+### Food and Drank
 - Alcocraft
 - Pam's HarvestCraft (Food Core, Crops, Trees)
 - Cooking For Blockheads
 
-## Magic
+### Magic
 - Botania
 
-## Building
+### Building
 - MrCrayfish's Furniture Mod
 - Macaw's: Bridges, Fences, Roofs, Windows
 
-## Tech, Energy, Storage
+### Tech, Energy, Storage
 - Applied Energistics 2
 - Extreme Reactors
 - Immersive Engineering
@@ -26,17 +26,17 @@
 - Storage Drawers
 - Tinker's Construct
 
-## Transportation
+### Transportation
 - Boatload
 - Ultimate Car Mod
 - Little Logistics
 - More Minecarts and Rails
 
-## World Gen and Dimensions
+### World Gen and Dimensions
 - Biomes O Plenty
 - Twilight Forest
 
-## Cosmetics, Quality of Life, HUD
+### Cosmetics, Quality of Life, HUD
 - Appleskin
 - Carry On
 - Cosmetic Armor Reworked
