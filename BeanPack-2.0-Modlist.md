@@ -33,7 +33,7 @@
 - More Minecarts and Rails
 
 ### World Gen and Dimensions
-- Biomes O Plenty
+- Oh The Biomes You'll Go
 - Twilight Forest
 
 ### Cosmetics, Quality of Life, HUD
